@@ -14,7 +14,7 @@
 
 ## <img src="https://api.iconify.design/lucide/user-round.svg?color=%2358a6ff" width="22" align="center" /> Sobre mim
 
-Sou desenvolvedor back-end em formação, focado em **PHP** e **Node.js**. Cursando Sistemas de Informação na UEMG.
+Sou desenvolvedor full stack em formação, com foco em **PHP** e **Node.js**. Estudante de Sistemas de Informação na UEMG.
 
 Aprendo construindo. Prefiro escolher um problema, montar o projeto e errar no caminho do que só assistir aula. É assim que desenvolvo meus projetos.
 
