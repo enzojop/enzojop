@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Enzo+Oliveira;Desenvolvedor+Back-end;PHP+e+Node.js;Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o" alt="Enzo Oliveira" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Enzo+Oliveira;Desenvolvedor+Full-Stack;PHP+e+Node.js;Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o" alt="Enzo Oliveira" />
 
 <br>
 
